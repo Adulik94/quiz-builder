@@ -1,0 +1,183 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "type": "radio",
+      "question": "How often do you wash your hair?",
+      "choices": [
+        { "id": "c1", "label": "Every day" },
+        { "id": "c2", "label": "Every other day" },
+        { "id": "c3", "label": "Once a week" }
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "checkbox",
+      "question": "What hair products do you use regularly?",
+      "choices": [
+        { "id": "c1", "label": "Shampoo" },
+        { "id": "c2", "label": "Conditioner" },
+        { "id": "c3", "label": "Hair oil" }
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "text",
+      "question": "Describe your hair in one sentence"
+    },
+    {
+      "id": "q4",
+      "type": "checkbox",
+      "question": "Which hair care habits do you follow regularly? (Select all that apply, and you can add your own)",
+      "choices": [
+        { "id": "wash_daily", "label": "Wash hair daily" },
+        { "id": "use_mask", "label": "Use hair mask weekly" },
+        { "id": "apply_oil", "label": "Apply hair oil" },
+        { "id": "trim_regularly", "label": "Get regular trims" },
+        { "id": "protect_heat", "label": "Use heat protection products" },
+        { "id": "avoid_chemicals", "label": "Avoid chemical treatments" }
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "radio",
+      "question": "Do you prefer short or long hair?",
+      "choices": [
+        { "id": "short", "label": "Short" },
+        { "id": "long", "label": "Long" },
+        { "id": "both", "label": "Depends on mood" }
+      ]
+    },
+    {
+      "id": "q6",
+      "type": "checkbox",
+      "question": "Which hair tools do you use?",
+      "choices": [
+        { "id": "brush", "label": "Brush" },
+        { "id": "comb", "label": "Comb" },
+        { "id": "dryer", "label": "Hair Dryer" },
+        { "id": "straightener", "label": "Straightener" }
+      ]
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "What is your favorite hair color?"
+    },
+    {
+      "id": "q8",
+      "type": "checkbox",
+      "question": "Select your preferred haircare routine:",
+      "choices": [
+        { "id": "daily", "label": "Daily wash" },
+        { "id": "weekly", "label": "Weekly mask" },
+        { "id": "oil", "label": "Apply hair oil" },
+        { "id": "trim", "label": "Regular trims" }
+      ]
+    }
+  ],
+
+  "recommendations": {
+    "oily": {
+      "title": "Oily",
+      "description": "Your scalp produces excess sebum, making your hair look greasy quickly. Focus on clarifying and lightweight products.",
+      "products": [
+        {
+          "id": 1,
+          "name": "Purifying Clarifying Shampoo",
+          "image": "/images/shampoo.webp",
+          "product_description": "A deep-cleansing formula that removes buildup and excess oil without stripping moisture.",
+          "price": "€18.00",
+          "rating": 4.6,
+          "reviews": 221
+        },
+        {
+          "id": 2,
+          "name": "Lightweight Volumizing Conditioner",
+          "image": "/images/conditioner.webp",
+          "product_description": "Conditions hair without weighing it down, providing lift and freshness.",
+          "price": "€20.00",
+          "rating": 4.8,
+          "reviews": 347
+        },
+        {
+          "id": 3,
+          "name": "Dry Shampoo Powder",
+          "image": "/images/dry_shampoo.webp",
+          "product_description": "Extends time between washes by absorbing oil and refreshing roots.",
+          "price": "€15.50",
+          "rating": 4.5,
+          "reviews": 178
+        }
+      ]
+    },
+
+    "normal": {
+      "title": "Normal/Balanced",
+      "description": "Your hair is generally well-balanced, not too oily and not too dry. Maintain with balanced, gentle care.",
+      "products": [
+        {
+          "id": 4,
+          "name": "Everyday Gentle Shampoo",
+          "image": "/images/gentle_shampoo.webp",
+          "product_description": "Perfect for daily use to maintain scalp and hair health.",
+          "price": "€17.00",
+          "rating": 4.7,
+          "reviews": 255
+        },
+        {
+          "id": 5,
+          "name": "Hydrating & Balancing Conditioner",
+          "image": "/images/hydrating_conditioner.webp",
+          "product_description": "Keeps moisture levels optimal without excess residue.",
+          "price": "€19.00",
+          "rating": 4.9,
+          "reviews": 402
+        },
+        {
+          "id": 6,
+          "name": "Argan Oil Hair Serum",
+          "image": "/images/serum.webp",
+          "product_description": "Adds shine and manages frizz without heaviness.",
+          "price": "€25.00",
+          "rating": 4.8,
+          "reviews": 317
+        }
+      ]
+    },
+
+    "dry": {
+      "title": "Dry/Coarse",
+      "description": "Your hair lacks moisture and can be prone to frizz and breakage. Focus on deep hydration and nourishing oils.",
+      "products": [
+        {
+          "id": 7,
+          "name": "Moisture-Rich Deep Hydration Shampoo",
+          "image": "/images/deep_shampoo.webp",
+          "product_description": "Infused with natural oils to restore moisture to dry strands.",
+          "price": "€19.00",
+          "rating": 4.8,
+          "reviews": 289
+        },
+        {
+          "id": 8,
+          "name": "Repairing Intensive Mask",
+          "image": "/images/mask.webp",
+          "product_description": "Weekly treatment to deeply nourish and repair damaged, dry hair.",
+          "price": "€22.00",
+          "rating": 4.9,
+          "reviews": 487
+        },
+        {
+          "id": 9,
+          "name": "Leave-In Conditioning Cream",
+          "image": "/images/leave_in.webp",
+          "product_description": "Provides all-day moisture and protection against environmental stress.",
+          "price": "€16.00",
+          "rating": 4.6,
+          "reviews": 153
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,45 @@
+.controls {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+
+/* General button style */
+.btn {
+  padding: 12px 28px;
+  background: transparent;
+  color: var(--text-primary);
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 20px;
+  font-family: var(--font-playfair), serif;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 3%;
+  display: flex;
+  align-items: center;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+}
+
+.btn:disabled {
+  opacity: 0.3;
+  cursor: default;
+}
+
+/* Arrows */
+.prev::before {
+  content: "←";
+  margin-right: 8px;
+  font-weight: bold;
+}
+
+.next::after {
+  content: "→";
+  margin-left: 8px;
+  font-weight: bold;
+}

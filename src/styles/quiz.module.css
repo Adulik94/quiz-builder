@@ -1,0 +1,190 @@
+/* General Styles */
+.page {
+  background: #f7f8fb;
+  border-radius: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh; /* ⭐ center children properly */
+
+}
+
+.pageWrapper {
+  width: 80%;
+  height: fit-content;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+  border: 1px solid #A3A3A3;
+  box-sizing: border-box;
+}
+
+.card {
+  width: 100%;
+  max-width: 900px;      
+  padding: 60px 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+
+/* Typography */
+.title {
+  font-size: 50px;
+  font-weight: 700;
+
+  color: var(--text-primary);
+}
+
+.subtitle {
+  font-size: 28px;
+  color: var(--text-secondary);
+  max-width: 800px;
+}
+
+.button {
+  margin-top: 40px;
+  padding: 20px 60px;
+  font-size: 24px;
+  font-weight: 500;
+  border-radius: 8px;
+  border: none;
+  background-color: #000;
+  color: #fff;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.button:hover {
+  opacity: 0.9;
+  transform: translateY(-2px);
+}
+
+
+/* Name Input */
+.question {
+  font-size: 46px;
+  margin-bottom: 30px;
+  min-height: 60px;
+  letter-spacing: 2px;
+  font-weight: 400;
+}
+
+.textInput {
+  width: 100%;
+  padding: 12px;
+  font-size: 18px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+
+/* Step Navigation */
+.stepNav {
+  font-size: 24px;
+  font-weight: 400;
+  color: var(--text-primary);
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+
+/* Result Page */
+.title span {
+  color: #1F7984;
+  font-size: 30px;
+  text-decoration: underline;
+}
+
+.subTitleResult {
+  font-size: 26px;
+  letter-spacing: 2px;
+  font-weight: 400;
+}
+
+
+/* Product Grid */
+.productGrid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: space-around;
+}
+
+
+/* ========================= */
+/* RESPONSIVE FIXES          */
+/* ========================= */
+
+
+/* Tablets — 1024px */
+@media (max-width: 1024px) {
+  .title {
+    font-size: 38px;
+  }
+
+  .card {
+    padding: 40px 30px;
+  }
+
+  .subTitleResult {
+    font-size: 22px;
+  }
+}
+
+
+/* Large Phones — 768px */
+@media (max-width: 768px) {
+  .card {
+    width: 95%;
+    height: auto;        /* improve usability on phones */
+    padding: 30px 20px;
+  }
+
+  .title {
+    font-size: 32px;
+  }
+
+  .title span {
+    font-size: 24px;
+  }
+
+  .productGrid {
+    justify-content: center;
+    gap: 20px;
+  }
+}
+
+
+/* Small Phones — 480px */
+@media (max-width: 480px) {
+  .card {
+    padding: 20px 15px;
+    border-radius: 10px;
+  }
+
+  .title {
+    font-size: 26px;
+  }
+
+  .title span {
+    font-size: 20px;
+  }
+
+  .subTitleResult {
+    font-size: 20px;
+  }
+
+  .productGrid {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+}
